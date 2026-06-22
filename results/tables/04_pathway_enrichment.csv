@@ -1,0 +1,13 @@
+"pathway","size","hits","hit_metabolites","p","FDR"
+"Fructose and mannose metabolism",2,2,"D-mannose;D-glucose",0.0649350649350649,0.779220779220779
+"Glycolysis / Gluconeogenesis",3,2,"D-glucose;acetate",0.168831168831169,0.875598086124402
+"Glycerophospholipid metabolism",1,1,"choline",0.272727272727273,0.875598086124402
+"Alanine, aspartate and glutamate metabolism",4,2,"L-glutamine;citric acid",0.291866028708134,0.875598086124402
+"Citrate cycle (TCA cycle)",2,1,"citric acid",0.48051948051948,0.961038961038961
+"Synthesis and degradation of ketone bodies",2,1,"acetate",0.48051948051948,0.961038961038961
+"Glycine, serine and threonine metabolism",4,1,"choline",0.751196172248804,1
+"Glyoxylate and dicarboxylate metabolism",4,1,"citric acid",0.751196172248804,1
+"Aminoacyl-tRNA biosynthesis",12,1,"L-glutamine",0.997185477061638,1
+"Valine, leucine and isoleucine biosynthesis",3,0,"",1,1
+"Phenylalanine, tyrosine and tryptophan biosynthesis",2,0,"",1,1
+"Arginine and proline metabolism",4,0,"",1,1

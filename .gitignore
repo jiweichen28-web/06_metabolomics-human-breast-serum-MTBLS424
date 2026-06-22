@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── 数据策略 ────────────────────────────────────────────────
+# data/ 纳入 ISA-Tab 小文本: MAF 矩阵 + 样本表 + assay 表(复现必需, 体积小)。
+# 原始 NMR 谱与下载压缩包不入库。
+*.zip
+*.nmrML
+*.mzML
+*.raw
+*.rds
+*.RData
+
+# 若希望结果图表不入库, 取消下面注释(默认纳入, 便于直接查看):
+# results/figures/
+# results/tables/
+
+# 内部交接文档(含绝对路径与下载链接, 不公开)
+HANDOFF.md
